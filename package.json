@@ -1,0 +1,26 @@
+{
+  "name": "silvano-pereira",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jrodolfosilva/lp-adv-silvano.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Jrodolfosilva/lp-adv-silvano/issues"
+  },
+  "homepage": "https://github.com/Jrodolfosilva/lp-adv-silvano#readme",
+  "description": "",
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "express": "^5.2.1",
+    "jsdom": "^27.4.0"
+  }
+}
