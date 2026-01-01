@@ -126,9 +126,8 @@ h1, h2, h3 {
   header .container,
   section,
   footer {
-   
-    padding-left: 40px;
-    padding-right: 40px;
+    padding-left: 12px;
+    padding-right: 12px;
   }
 }
 
@@ -140,3 +139,20 @@ h1, h2, h3 {
     padding-right: 144px;
   }
 }
+
+/* Stacking cards effect */
+.cards-container-sticky {
+    position: relative;
+}
+
+.specialty-card-sticky {
+    position: sticky;
+    top: 120px;
+    margin-bottom: 2rem;
+}
+
+.specialty-card-sticky:nth-child(2) { top: 140px; }
+.specialty-card-sticky:nth-child(3) { top: 160px; }
+.specialty-card-sticky:nth-child(4) { top: 180px; }
+.specialty-card-sticky:nth-child(5) { top: 200px; }
+.specialty-card-sticky:nth-child(6) { top: 220px; }
