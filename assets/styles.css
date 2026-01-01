@@ -126,6 +126,7 @@ h1, h2, h3 {
   header .container,
   section,
   footer {
+   
     padding-left: 12px;
     padding-right: 12px;
   }
@@ -145,14 +146,36 @@ h1, h2, h3 {
     position: relative;
 }
 
-.specialty-card-sticky {
-    position: sticky;
-    top: 120px;
-    margin-bottom: 2rem;
+.step-card-highlight {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    transition: box-shadow 0.3s ease-in-out;
 }
 
-.specialty-card-sticky:nth-child(2) { top: 140px; }
-.specialty-card-sticky:nth-child(3) { top: 160px; }
-.specialty-card-sticky:nth-child(4) { top: 180px; }
-.specialty-card-sticky:nth-child(5) { top: 200px; }
-.specialty-card-sticky:nth-child(6) { top: 220px; }
+.step-card-highlight:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.07), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
+}
+
+
+.specialty-card-sticky {
+    margin-bottom: 1.5rem; /* Espaçamento no mobile */
+}
+
+@media (min-width: 1024px) {
+    .specialty-card-sticky {
+        position: sticky;
+        top: 120px;
+        margin-bottom: 2rem;
+    }
+
+    .specialty-card-sticky:nth-child(2) { top: 140px; }
+    .specialty-card-sticky:nth-child(3) { top: 160px; }
+    .specialty-card-sticky:nth-child(4) { top: 180px; }
+    .specialty-card-sticky:nth-child(5) { top: 200px; }
+    .specialty-card-sticky:nth-child(6) { top: 220px; }
+}
+
+/* Override for full-bleed map section */
+#presentation-map-section {
+    padding-left: 0;
+    padding-right: 0;
+}
